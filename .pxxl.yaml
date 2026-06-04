@@ -1,0 +1,17 @@
+type: laravel
+
+build:
+  command: |
+    php artisan key:generate
+    php artisan config:cache
+    php artisan route:cache
+    php artisan view:cache
+
+install:
+  command: composer install --no-dev --prefer-dist --optimize-autoloader
+
+start:
+  command: php artisan serve --host=0.0.0.0 --port=8000
+
+release:
+  command: php artisan migrate --force
