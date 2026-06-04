@@ -1,0 +1,12 @@
+{
+    "name": "devmetrics-backend",
+    "version": "1.0.0",
+    "description": "Laravel backend for DevMetrics",
+    "scripts": {
+        "build": "php artisan key:generate && php artisan config:cache && php artisan route:cache && php artisan view:cache",
+        "postinstall": "php artisan optimize"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
