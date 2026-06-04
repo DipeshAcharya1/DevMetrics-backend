@@ -1,5 +1,6 @@
-.git
-node_modules
-tests
-storage/logs/*
-.env
+vendor/ 
+.env 
+.git/ 
+storage/logs/ 
+tests/ 
+node_modules/ 
